@@ -1,0 +1,17 @@
+.MODEL SMALL
+.STACK 100H
+.DATA
+    MESSAGE DB 'Hello from 8086 assembly!$'
+.CODE
+MAIN PROC
+    MOV AX, @DATA
+    MOV DS, AX
+
+    MOV AH, 09H
+    LEA DX, MESSAGE
+    INT 21H
+
+    MOV AX, 4C00H
+    INT 21H
+MAIN ENDP
+END MAIN

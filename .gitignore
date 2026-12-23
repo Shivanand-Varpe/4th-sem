@@ -1,0 +1,67 @@
+# Syllabus & reference files (keep only code in repo)
+*.pdf
+*.PDF
+python/314004-PYTHON PROGRAMMING.txt
+ui-ux/314005-UI_UX DESIGN.txt
+java/314317-JAVA PROGRAMMING.txt
+dccn/314318-DATA COMMUNICATION AND COMPUTER NETWORK.txt
+microprocessor/314321-MICROPROCESSOR PROGRAMMING.txt
+
+# Python virtual environments & caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Local TASM toolchain (Borland binaries, not part of source code)
+/assembly/
+TASM-MASTER/
+
+# 8086 Assembly build & Turbo Debugger artifacts
+*.OBJ
+*.obj
+*.EXE
+*.exe
+*.COM
+*.com
+*.MAP
+*.map
+*.LST
+*.lst
+*.CRF
+*.crf
+*.TR
+*.tr
+*.TD
+*.td
+*.LIB
+*.lib
+*.LOG
+*.log
+
+# Java build artifacts
+*.class
+*.jar
+*.war
+*.ear
+bin/
+out/
+target/
+
+# Environment & secrets
+.env
+.env.*
+
+# Editor & OS files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
